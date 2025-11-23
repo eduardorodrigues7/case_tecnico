@@ -4,7 +4,7 @@ Título do Projeto:
 
 🐾 Sistema CRUD de Gerenciamento de Pets – Teste Prático de Estágio
 
-🎯 Objetivo do Sistema:
+🎯# Objetivo do Sistema:
 
 Este projeto tem como finalidade implementar um sistema CRUD completo (Create, Read, Update, Delete) para o gerenciamento de pets, conforme solicitado no teste prático de estágio.
 A solução foi desenvolvida com foco em:
@@ -30,7 +30,7 @@ Clareza na lógica
 O sistema permite registrar, listar, editar, excluir e consultar informações de pets armazenados em um banco de dados local SQLite.
 
 
-🐍 Arquitetura da Solução
+🐍 # Arquitetura da Solução
 
 A aplicação foi desenvolvida utilizando Python como linguagem principal e SQLite como banco de dados local. A escolha por estas tecnologias foi feita com base em fatores como:
 
@@ -40,7 +40,7 @@ SQLite é um banco de dados que não requer instalação e funciona por arquivo 
 
 Ambas as tecnologias garantem rápida implementação, leveza e confiabilidade.
 
-📌 Tecnologias utilizadas
+📌 # Tecnologias utilizadas
 Linguagem:
 
 Python 3 (nativo, sem dependências externas)
@@ -57,7 +57,7 @@ datetime – validação e formatação de datas
 
 os – verificação do caminho do arquivo do banco (opcional)
 
-🧩 Banco de Dados:
+🧩 # Banco de Dados:
 
 SQLite (petdb.sqlite)
 
@@ -91,7 +91,7 @@ descricao | 	TEXT	| Descrição do pet
 3. Abra um terminal na pasta do projeto.
 4. Execute:
 
-📄 Funcionalidades do Sistema
+📄 # Funcionalidades do Sistema
 ✔ 1. Cadastrar Pet (Create)
 
 O usuário informa:
@@ -140,7 +140,7 @@ Descrição opcional
 
 Identificador deve existir antes de atualizar/excluir
 
-Justificativa das escolhas técnicas
+# Justificativa das escolhas técnicas
 🔹 Python
 
 Pelo fato de o candidato ainda estar aprendendo programação e banco de dados, Python se tornou a melhor escolha devido a:
@@ -195,11 +195,11 @@ Extremamente portátil
 
 Pode ser entregue para avaliação sem instalar nada extra
 
--> Conclusão
+-> # Conclusão
 
 O sistema CRUD desenvolvido cumpre 100% dos requisitos do teste prático.
 Além de funcional, ele é organizado, seguro e escrito com boas práticas de desenvolvimento Python, garantindo facilidade de entendimento durante a avaliação.
 
-📌 Autor
+📌 # Autor
 
 Projeto desenvolvido por Eduardo Rodrigues para teste prático de estágio da DTI Digital.
